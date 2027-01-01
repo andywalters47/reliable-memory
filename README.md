@@ -7,6 +7,14 @@ are in the same state; and the same is true in continuous time. As a corollary t
 
 The theorems, the construction and the plan of the proof are those of Gács. The automaton is a modified version of his.
 
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2027-01-01-000214.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000214)
+
+- Paper: *A machine-checked proof of Gács's theorem on reliable memory in one dimension*, on Zenodo
+  ([doi:10.5281/zenodo.25665129](https://doi.org/10.5281/zenodo.25665129)) and on Hexagon
+  ([hexagon:2612.10783](https://hexagonmath.org/2612.10783v1)); also in this repository, [`manuscript/reliable-memory.pdf`](manuscript/reliable-memory.pdf)
+- Palomar registry: [PALOMAR-2027-01-01-000214](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000214&version=1),
+  for commit [`b768293`](https://github.com/andywalters47/reliable-memory/tree/b768293bce3a15d01b15ca559da3ab2be9e4be51)
+
 ## What is proved
 
 | Theorem | Statement | Lean |
